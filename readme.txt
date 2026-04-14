@@ -1,35 +1,33 @@
-📌 Job Market Data Pipeline
-🚀 Overview
+JOB MARKET DATA PIPELINE
 
+OVERVIEW
 This project is an automated data engineering pipeline that fetches job listings from a public API, processes the data, performs cleaning and validation, extracts insights, and stores structured outputs for analysis.
 
 It demonstrates core skills in:
-
 API integration
 Data engineering pipelines
 Data cleaning & validation
 Automation using Python
 Basic analytics & reporting
 SQLite database integration
-🧠 Problem Statement
 
+PROBLEM STATEMENT
 Job data from APIs is often:
-
 Unstructured
 Nested (JSON format)
 Inconsistent
 Contains missing values
-
 This project solves that by building a reliable ETL pipeline (Extract → Transform → Load).
 
-⚙️ Tech Stack
-Python 🐍
+TECH STACK
+Python 
 Pandas
 Requests
 SQLite3
 JSON
 CLI (Argparse)
-📊 Features
+
+FEATURES
 🔹 Data Extraction
 Fetches job listings from public API
 Handles pagination dynamically
@@ -49,7 +47,7 @@ Top job roles
 Top hiring locations
 Most in-demand skills
 
-▶️ How to Run
+HOW TO RUN
 1. Clone repository
 git clone https://github.com/YOUR_USERNAME/job-market-pipeline.git
 cd job-market-pipeline
@@ -63,7 +61,7 @@ python src/pipeline.py
 (Optional) Limit data
 python src/pipeline.py --limit 50
 
-📈 Sample Output
+SAMPLE OUTPUT
 Fetched job listings from API
 Cleaned structured dataset
 Generated insights:
@@ -71,14 +69,16 @@ Top job roles
 Top skills in demand
 Top hiring locations
 Stored results in SQLite database
-💡 Key Learnings
+
+KEY LEARNINGS
 Handling real-world API failures (timeouts, 403 errors)
 Implementing pagination in APIs
 Cleaning nested JSON data
 Building modular ETL pipelines
 Using SQLite for local data storage
 Writing production-style Python scripts
-🔥 Future Improvements
+
+FUTURE IMPROVEMENTS
 Add Streamlit dashboard for visualization
 Deploy pipeline on cloud (AWS/GCP)
 Add email reporting system
